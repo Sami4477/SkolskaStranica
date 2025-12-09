@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O nama - Školski Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-graduation-cap"></i> Školski Portal</a>
+            <div class="nav-menu">
+                <a href="index.html"><i class="fas fa-home"></i> Početna</a>
+                <a href="about.html" class="active"><i class="fas fa-info-circle"></i> O nama</a>
+                <a href="gallery.html"><i class="fas fa-images"></i> Galerija</a>
+                <a href="schedule.html"><i class="fas fa-calendar-alt"></i> Satnica & Plan</a>
+                <div class="user-menu">
+                    <span id="userDisplay">Gost</span>
+                    <a href="login.html" class="btn-login"><i class="fas fa-sign-in-alt"></i> Prijava</a>
+                    <a href="register.html" class="btn-register"><i class="fas fa-user-plus"></i> Registracija</a>
+                    <a href="#" id="logoutBtn" style="display:none"><i class="fas fa-sign-out-alt"></i> Odjava</a>
+                </div>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <div class="about-container">
+        <h1><i class="fas fa-info-circle"></i> O nama</h1>
+        <div class="about-content">
+            <h2>Dobrodošli na Školski Portal</h2>
+            <p>Školski Portal je informativna platforma kreirana sa ciljem da olakša komunikaciju između škole, učenika, nastavnika i roditelja. Naša misija je da pružimo jednostavan i efikasan način za dijeljenje informacija, događaja i resursa.</p>
+            
+            <h2>Naša misija</h2>
+            <p>Stvoriti digitalnu zajednicu koja podržava obrazovni proces kroz:</p>
+            <ul>
+                <li>Brzo i jednostavno dijeljenje informacija</li>
+                <li>Pristup školskom kalendaru i satnici</li>
+                <li>Galeriju školskih aktivnosti i događaja</li>
+                <li>Mogućnost interakcije za sve korisnike</li>
+            </ul>
+            
+            <h2>Funkcionalnosti portala</h2>
+            <p>Naš portal nudi tri nivoa pristupa:</p>
+            
+            <h3>1. Obični korisnik (Učenik/Roditelj)</h3>
+            <p>Može pregledati sve informacije, galeriju, satnicu i kalendar događaja.</p>
+            
+            <h3>2. Autor (Nastavnik)</h3>
+            <p>Može objavljivati članke, ažurirati sadržaje i upravljati vlastitim postovima.</p>
+            
+            <h3>3. Administrator</h3>
+            <p>Ima potpuni pristup svim funkcionalnostima, uključujući upravljanje korisnicima i svim sadržajima.</p>
+            
+            <h2>Kontakt informacije</h2>
+            <p><strong>Adresa:</strong> Ulica škole 123, 71000 Sarajevo</p>
+            <p><strong>Telefon:</strong> +387 33 123 456</p>
+            <p><strong>Email:</strong> info@skolski-portal.ba</p>
+            <p><strong>Radno vrijeme:</strong> Ponedjeljak - Petak, 08:00 - 16:00</p>
+            
+            <div style="margin-top: 30px; padding: 20px; background-color: #f8f9fa; border-radius: 5px;">
+                <h3>Test korisnički računi</h3>
+                <p><strong>Admin:</strong> admin@skola.ba / admin123</p>
+                <p><strong>Autor:</strong> autor@skola.ba / autor123</p>
+                <p><strong>Korisnik:</strong> korisnik@skola.ba / korisnik123</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Školski Portal</h3>
+                    <p>Informativni portal za učenike, nastavnike i roditelje</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Ulica škole 123, Grad</p>
+                    <p><i class="fas fa-envelope"></i> info@skolski-portal.ba</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Školski Portal. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
